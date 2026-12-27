@@ -5,7 +5,7 @@ Places a virtual box on a pantry shelf in a set of 24 iPhone photos, so that it 
 <p>
   <img src="overlays_final_output/overlay%201.png" width="32%">
   <img src="overlays_final_output/overlay%2012.png" width="32%">
-  <img src="CMPEN_HONORS_MEDIA/reprojected.png" width="32%">
+  <img src="overlays_final_output/overlay%2015.png" width="32%">
 </p>
 
 ## How it works
