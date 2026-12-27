@@ -1,0 +1,12 @@
+.DS_Store
+*.HEIC
+*.mov
+*.db
+*.db-shm
+*.db-wal
+*.bin
+*.ply
+*.prj
+resources/
+overlays1/
+HonorsProject_Dataset/
